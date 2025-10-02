@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap');
+
+:root {
+    --primary: #001711;
+    --accent: #562400;
+    --secondary: #A78BFA;
+    --success: #007651;
+    --light-bg: #f4eee9;
+    --text: #333;
+    --white: #fff;
+}
+
+/* TITRES */
+.header-title,
+.section-title,
+.project-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+/* TEXTES */
+.body,
+.about-text,
+.project-description,
+.header-subtitle,
+.project-link {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.4px;
+}
+
+.body {
+    margin: 0;
+    padding: 0;
+    background: var(--light-bg);
+    color: var(--text);
+}
+
+.header {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem;
+    border-radius: 10rem;
+    max-width: 800px;
+    width: 90%;
+    margin: auto;
+    margin-top: 3rem;
+    transition: background 0.4s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header:hover {
+    background: #00221a;
+    transform: scale(1.01);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.header-title {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.header-subtitle {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.section {
+    max-width: 800px;
+    margin: auto;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.section-title {
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+    color: var(--primary);
+}
+
+.section::after {
+    content: "";
+    position: absolute;
+    bottom: -1rem;
+    left: 50%;
+    transform: translateX(-50%) scaleX(0);
+    width: 600px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 5px;
+    transition: transform 0.4s ease;
+    transform-origin: center;
+}
+
+.section:hover::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+.project {
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.project-title {
+    margin-top: 0;
+    color: var(--accent);
+    font-size: 1.4rem;
+}
+
+.project-link {
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 0.5rem;
+    background: var(--accent);
+    color: var(--white);
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    transition: transform 0.3s ease, color 0.4s ease-in-out, box-shadow 0.4s ease-in-out;
+    box-shadow: inset 0 0 0 0 var(--accent);
+}
+
+.project-link:hover {
+    text-decoration: none;
+    box-shadow: inset 130px 0 0 0 var(--primary);
+    color: white;
+}
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.skills-list li {
+    background: var(--white);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--light-bg);
+    padding: 2rem;
+    font-size: 0.9rem;
+}
+.footer-text {
+    display: flex;
+    align-items: center;
+}
+
+.footer-logo {
+    width: 2rem;
+    transition: transform 0.3s ease;
+    padding: 10px;
+}
+
+.footer-logo:hover {
+    transform: scale(1.03);
+}
+.footer-right {
+    display: flex;
+    justify-content: end;
+    padding: 10px;
+    font-size: 12px;
+}
+@media screen and (max-width: 768px) {
+    .header {
+      padding: 1.5rem;
+      border-radius: 3rem;
+    }
+  
+    .header-title {
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+  
+    .header-subtitle {
+      font-size: 0.95rem;
+    }
+  
+    .section-title {
+      font-size: 1.5rem;
+    }
+  
+    .project-title {
+      font-size: 1.2rem;
+    }
+  
+    .project-link {
+      font-size: 0.9rem;
+      padding: 0.3rem 0.7rem;
+    }
+  
+    .footer {
+      padding: 1.5rem;
+      font-size: 0.8rem;
+    }
+  
+    .footer-logo {
+      width: 1.6rem;
+    }
+  }
